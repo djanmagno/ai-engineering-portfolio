@@ -62,7 +62,7 @@ ai-engineering-portfolio/
 ## Writing
 
 - **LinkedIn:** hands-on posts every 2 weeks starting week 3 — patterns, lessons learned, and what surprised me
-- **Substack:** quarterly deep-dives at [@djan1](https://substack.com/@djan1)
+- **Substack:** quarterly deep-dives at [@djanmagno](https://substack.com/@djanmagno)
 
 ---
 
